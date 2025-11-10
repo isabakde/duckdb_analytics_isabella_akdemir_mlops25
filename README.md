@@ -1,0 +1,2 @@
+# duckdb_analytics_isabella_akdemir_mlops25
+Learning duckdb
